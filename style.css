@@ -85,3 +85,17 @@ footer p {
 footer strong {
     color: #001F5C;
 }
+header {
+    background-color: #ffcccc; /* Light Red */
+    color: #006400; /* Deep Green */
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+header h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: bold;
+}
